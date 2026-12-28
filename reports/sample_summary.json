@@ -1,0 +1,549 @@
+{
+  "dataset_label": "Synthetic sample data \u2014 deterministic generator, seed 42. Not real employer data.",
+  "generated_from": {
+    "tickets": 200,
+    "period_start": "2026-01-06T09:50:00",
+    "period_end": "2026-03-30T17:01:00",
+    "as_of": "2026-04-02T23:44:43"
+  },
+  "sla_targets": {
+    "P1": {
+      "response_hours": 1.0,
+      "resolution_hours": 8.0
+    },
+    "P2": {
+      "response_hours": 4.0,
+      "resolution_hours": 24.0
+    },
+    "P3": {
+      "response_hours": 8.0,
+      "resolution_hours": 72.0
+    },
+    "P4": {
+      "response_hours": 24.0,
+      "resolution_hours": 120.0
+    }
+  },
+  "overview": {
+    "total_tickets": 200,
+    "open": 8,
+    "resolved_or_closed": 192,
+    "cancelled": 0,
+    "status_counts": {
+      "Closed": 68,
+      "In Progress": 4,
+      "Open": 1,
+      "Pending": 3,
+      "Resolved": 124
+    }
+  },
+  "sla": {
+    "response": {
+      "evaluated": 200,
+      "breached": 27,
+      "compliance_percent": 86.5
+    },
+    "resolution": {
+      "evaluated": 200,
+      "breached": 31,
+      "compliance_percent": 84.5
+    },
+    "tickets_breaching_either": 53,
+    "breached_ticket_ids": [
+      "TKT-0197",
+      "TKT-0136",
+      "TKT-0060",
+      "TKT-0014",
+      "TKT-0191",
+      "TKT-0146",
+      "TKT-0114",
+      "TKT-0101",
+      "TKT-0012",
+      "TKT-0017",
+      "TKT-0039",
+      "TKT-0085",
+      "TKT-0053",
+      "TKT-0037",
+      "TKT-0158",
+      "TKT-0095",
+      "TKT-0054",
+      "TKT-0161",
+      "TKT-0091",
+      "TKT-0046",
+      "TKT-0079",
+      "TKT-0195",
+      "TKT-0069",
+      "TKT-0168",
+      "TKT-0071",
+      "TKT-0194",
+      "TKT-0077",
+      "TKT-0150",
+      "TKT-0044",
+      "TKT-0016",
+      "TKT-0153",
+      "TKT-0102",
+      "TKT-0089",
+      "TKT-0183",
+      "TKT-0105",
+      "TKT-0108",
+      "TKT-0056",
+      "TKT-0067",
+      "TKT-0169",
+      "TKT-0019",
+      "TKT-0049",
+      "TKT-0064",
+      "TKT-0061",
+      "TKT-0138",
+      "TKT-0057",
+      "TKT-0042",
+      "TKT-0126",
+      "TKT-0001",
+      "TKT-0075",
+      "TKT-0137",
+      "TKT-0155",
+      "TKT-0162",
+      "TKT-0022"
+    ]
+  },
+  "metrics_hours": {
+    "mttr_mean_time_to_resolve": 39.73,
+    "mttf_mean_time_to_fix_closed_only": 39.73,
+    "median_resolution": 27.78,
+    "p90_resolution": 80.57,
+    "first_response_avg": 6.27,
+    "first_response_median": 3.43,
+    "first_response_p90": 13.84
+  },
+  "by_priority": [
+    {
+      "priority": "P1",
+      "tickets": 7,
+      "open": 0,
+      "targets": {
+        "response_hours": 1.0,
+        "resolution_hours": 8.0
+      },
+      "response_compliance_percent": 85.71,
+      "resolution_compliance_percent": 85.71,
+      "response_breaches": 1,
+      "resolution_breaches": 1,
+      "avg_first_response_hours": 0.44,
+      "avg_resolution_hours": 5.96
+    },
+    {
+      "priority": "P2",
+      "tickets": 47,
+      "open": 5,
+      "targets": {
+        "response_hours": 4.0,
+        "resolution_hours": 24.0
+      },
+      "response_compliance_percent": 78.72,
+      "resolution_compliance_percent": 70.21,
+      "response_breaches": 10,
+      "resolution_breaches": 14,
+      "avg_first_response_hours": 2.56,
+      "avg_resolution_hours": 16.08
+    },
+    {
+      "priority": "P3",
+      "tickets": 87,
+      "open": 2,
+      "targets": {
+        "response_hours": 8.0,
+        "resolution_hours": 72.0
+      },
+      "response_compliance_percent": 90.8,
+      "resolution_compliance_percent": 86.21,
+      "response_breaches": 8,
+      "resolution_breaches": 12,
+      "avg_first_response_hours": 4.24,
+      "avg_resolution_hours": 37.81
+    },
+    {
+      "priority": "P4",
+      "tickets": 59,
+      "open": 1,
+      "targets": {
+        "response_hours": 24.0,
+        "resolution_hours": 120.0
+      },
+      "response_compliance_percent": 86.44,
+      "resolution_compliance_percent": 93.22,
+      "response_breaches": 8,
+      "resolution_breaches": 4,
+      "avg_first_response_hours": 12.9,
+      "avg_resolution_hours": 63.75
+    }
+  ],
+  "by_category": [
+    {
+      "name": "Software",
+      "tickets": 38,
+      "share_percent": 19.0,
+      "open": 3,
+      "resolved": 35,
+      "breached": 12,
+      "avg_resolution_hours": 34.3
+    },
+    {
+      "name": "Hardware",
+      "tickets": 36,
+      "share_percent": 18.0,
+      "open": 3,
+      "resolved": 33,
+      "breached": 15,
+      "avg_resolution_hours": 48.28
+    },
+    {
+      "name": "Network",
+      "tickets": 23,
+      "share_percent": 11.5,
+      "open": 0,
+      "resolved": 23,
+      "breached": 4,
+      "avg_resolution_hours": 40.73
+    },
+    {
+      "name": "Microsoft 365",
+      "tickets": 22,
+      "share_percent": 11.0,
+      "open": 0,
+      "resolved": 22,
+      "breached": 4,
+      "avg_resolution_hours": 58.4
+    },
+    {
+      "name": "Printer",
+      "tickets": 22,
+      "share_percent": 11.0,
+      "open": 2,
+      "resolved": 20,
+      "breached": 8,
+      "avg_resolution_hours": 35.29
+    },
+    {
+      "name": "VPN",
+      "tickets": 22,
+      "share_percent": 11.0,
+      "open": 0,
+      "resolved": 22,
+      "breached": 5,
+      "avg_resolution_hours": 34.76
+    },
+    {
+      "name": "Email",
+      "tickets": 19,
+      "share_percent": 9.5,
+      "open": 0,
+      "resolved": 19,
+      "breached": 3,
+      "avg_resolution_hours": 32.63
+    },
+    {
+      "name": "Account & Access",
+      "tickets": 18,
+      "share_percent": 9.0,
+      "open": 0,
+      "resolved": 18,
+      "breached": 2,
+      "avg_resolution_hours": 29.05
+    }
+  ],
+  "assignee_workload": [
+    {
+      "name": "agent-03",
+      "tickets": 56,
+      "share_percent": 28.0,
+      "open": 3,
+      "resolved": 53,
+      "breached": 15,
+      "avg_resolution_hours": 36.83
+    },
+    {
+      "name": "agent-01",
+      "tickets": 47,
+      "share_percent": 23.5,
+      "open": 4,
+      "resolved": 43,
+      "breached": 14,
+      "avg_resolution_hours": 40.45
+    },
+    {
+      "name": "agent-02",
+      "tickets": 43,
+      "share_percent": 21.5,
+      "open": 1,
+      "resolved": 42,
+      "breached": 9,
+      "avg_resolution_hours": 28.76
+    },
+    {
+      "name": "agent-04",
+      "tickets": 31,
+      "share_percent": 15.5,
+      "open": 0,
+      "resolved": 31,
+      "breached": 8,
+      "avg_resolution_hours": 51.92
+    },
+    {
+      "name": "agent-05",
+      "tickets": 23,
+      "share_percent": 11.5,
+      "open": 0,
+      "resolved": 23,
+      "breached": 7,
+      "avg_resolution_hours": 48.7
+    }
+  ],
+  "weekly_trends": [
+    {
+      "week_start": "2026-01-05",
+      "total": 8,
+      "by_category": {
+        "Account & Access": 1,
+        "Hardware": 1,
+        "Network": 1,
+        "Software": 4,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P1": 2,
+        "P2": 1,
+        "P3": 2,
+        "P4": 3
+      }
+    },
+    {
+      "week_start": "2026-01-12",
+      "total": 22,
+      "by_category": {
+        "Account & Access": 3,
+        "Email": 1,
+        "Hardware": 5,
+        "Microsoft 365": 1,
+        "Network": 2,
+        "Printer": 3,
+        "Software": 4,
+        "VPN": 3
+      },
+      "by_priority": {
+        "P2": 7,
+        "P3": 9,
+        "P4": 6
+      }
+    },
+    {
+      "week_start": "2026-01-19",
+      "total": 17,
+      "by_category": {
+        "Email": 2,
+        "Hardware": 2,
+        "Microsoft 365": 1,
+        "Network": 2,
+        "Printer": 1,
+        "Software": 5,
+        "VPN": 4
+      },
+      "by_priority": {
+        "P2": 3,
+        "P3": 11,
+        "P4": 3
+      }
+    },
+    {
+      "week_start": "2026-01-26",
+      "total": 13,
+      "by_category": {
+        "Account & Access": 1,
+        "Email": 2,
+        "Hardware": 1,
+        "Microsoft 365": 2,
+        "Network": 1,
+        "Printer": 3,
+        "Software": 2,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P2": 1,
+        "P3": 5,
+        "P4": 7
+      }
+    },
+    {
+      "week_start": "2026-02-02",
+      "total": 17,
+      "by_category": {
+        "Hardware": 4,
+        "Microsoft 365": 4,
+        "Network": 3,
+        "Printer": 3,
+        "VPN": 3
+      },
+      "by_priority": {
+        "P1": 1,
+        "P2": 5,
+        "P3": 5,
+        "P4": 6
+      }
+    },
+    {
+      "week_start": "2026-02-09",
+      "total": 14,
+      "by_category": {
+        "Account & Access": 1,
+        "Email": 2,
+        "Hardware": 3,
+        "Microsoft 365": 2,
+        "Network": 2,
+        "Software": 3,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P1": 1,
+        "P2": 3,
+        "P3": 7,
+        "P4": 3
+      }
+    },
+    {
+      "week_start": "2026-02-16",
+      "total": 14,
+      "by_category": {
+        "Account & Access": 1,
+        "Email": 3,
+        "Hardware": 2,
+        "Network": 3,
+        "Printer": 1,
+        "Software": 3,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P1": 1,
+        "P2": 4,
+        "P3": 4,
+        "P4": 5
+      }
+    },
+    {
+      "week_start": "2026-02-23",
+      "total": 24,
+      "by_category": {
+        "Account & Access": 1,
+        "Email": 6,
+        "Hardware": 3,
+        "Microsoft 365": 5,
+        "Network": 3,
+        "Printer": 1,
+        "Software": 3,
+        "VPN": 2
+      },
+      "by_priority": {
+        "P2": 4,
+        "P3": 12,
+        "P4": 8
+      }
+    },
+    {
+      "week_start": "2026-03-02",
+      "total": 18,
+      "by_category": {
+        "Account & Access": 2,
+        "Email": 1,
+        "Hardware": 3,
+        "Microsoft 365": 3,
+        "Network": 2,
+        "Printer": 2,
+        "Software": 4,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P2": 4,
+        "P3": 8,
+        "P4": 6
+      }
+    },
+    {
+      "week_start": "2026-03-09",
+      "total": 15,
+      "by_category": {
+        "Account & Access": 3,
+        "Email": 1,
+        "Hardware": 5,
+        "Microsoft 365": 1,
+        "Network": 2,
+        "VPN": 3
+      },
+      "by_priority": {
+        "P1": 2,
+        "P2": 5,
+        "P3": 5,
+        "P4": 3
+      }
+    },
+    {
+      "week_start": "2026-03-16",
+      "total": 19,
+      "by_category": {
+        "Account & Access": 3,
+        "Hardware": 3,
+        "Microsoft 365": 1,
+        "Network": 2,
+        "Printer": 4,
+        "Software": 5,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P2": 4,
+        "P3": 9,
+        "P4": 6
+      }
+    },
+    {
+      "week_start": "2026-03-23",
+      "total": 12,
+      "by_category": {
+        "Account & Access": 1,
+        "Email": 1,
+        "Hardware": 2,
+        "Microsoft 365": 2,
+        "Printer": 3,
+        "Software": 3
+      },
+      "by_priority": {
+        "P2": 4,
+        "P3": 5,
+        "P4": 3
+      }
+    },
+    {
+      "week_start": "2026-03-30",
+      "total": 7,
+      "by_category": {
+        "Account & Access": 1,
+        "Hardware": 2,
+        "Printer": 1,
+        "Software": 2,
+        "VPN": 1
+      },
+      "by_priority": {
+        "P2": 2,
+        "P3": 5
+      }
+    }
+  ],
+  "reopen": {
+    "field_available": true,
+    "tickets_with_reopen_data": 200,
+    "reopened_tickets": 9,
+    "reopen_rate_percent": 4.5
+  },
+  "data_quality": {
+    "rows_skipped": 0,
+    "errors": [],
+    "missing_first_response": 0,
+    "missing_resolved": 8,
+    "priorities_without_sla_target": []
+  }
+}
