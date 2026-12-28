@@ -1,0 +1,18 @@
+{
+    "P1": {
+        "resolution_hours": 8,
+        "response_hours": 1
+    },
+    "P2": {
+        "resolution_hours": 24,
+        "response_hours": 4
+    },
+    "P3": {
+        "resolution_hours": 72,
+        "response_hours": 8
+    },
+    "P4": {
+        "resolution_hours": 120,
+        "response_hours": 24
+    }
+}
